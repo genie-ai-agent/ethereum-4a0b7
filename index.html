@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ethereum — the world computer</title>
+  <meta name="description" content="A friendly tour of Ethereum: what it is, how it works, milestones, and the ecosystem built on top." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%238a92ff' d='M16 2 6 17l10 6 10-6L16 2zM6 19l10 11 10-11-10 6-10-6z'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <a class="brand" href="#top">
+        <span class="diamond" aria-hidden="true"></span>
+        <span>Ethereum</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#what">What</a></li>
+        <li><a href="#how">How</a></li>
+        <li><a href="#timeline">Timeline</a></li>
+        <li><a href="#ecosystem">Ecosystem</a></li>
+        <li><a href="#learn">Learn</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-inner" id="top">
+      <h1>The world computer.</h1>
+      <p class="lede">Ethereum is a decentralized network where anyone can deploy code that runs exactly as written, with no one in charge. Money, identity, art, and games, all on the same open backend.</p>
+
+      <div class="price-card" id="price-card" aria-live="polite">
+        <div class="price-row">
+          <span class="label">ETH / USD</span>
+          <span class="price" id="price">…</span>
+        </div>
+        <div class="price-row sub">
+          <span id="change" class="change">loading live price</span>
+          <span class="source">via CoinGecko</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="what" class="section">
+      <h2>What is Ethereum?</h2>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>Programmable money</h3>
+          <p>Ether (ETH) is the native asset. Smart contracts let you write rules that move it without a middleman.</p>
+        </article>
+        <article class="card">
+          <h3>Decentralized</h3>
+          <p>Thousands of validators run the network. No single company can shut it off or rewrite the rules.</p>
+        </article>
+        <article class="card">
+          <h3>Open by default</h3>
+          <p>Every contract is auditable. Anyone, anywhere, can build on top without asking permission.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="how" class="section alt">
+      <h2>How it works</h2>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>Proof of stake</h3>
+          <p>Since The Merge in 2022, validators stake ETH to propose and attest blocks. Energy use dropped roughly 99.95%.</p>
+        </article>
+        <article class="card">
+          <h3>The EVM</h3>
+          <p>The Ethereum Virtual Machine runs smart contracts deterministically across every node. Same input, same output, everywhere.</p>
+        </article>
+        <article class="card">
+          <h3>Gas</h3>
+          <p>Every transaction pays a fee in ETH (gwei). It compensates validators and rate-limits the network.</p>
+        </article>
+        <article class="card">
+          <h3>Layer 2s</h3>
+          <p>Rollups like Arbitrum, Optimism, Base, and zkSync batch transactions off-chain and post proofs to L1, making fees cheap.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="timeline" class="section">
+      <h2>Milestones</h2>
+      <ol class="timeline" id="timeline-list"></ol>
+    </section>
+
+    <section id="ecosystem" class="section alt">
+      <h2>Ecosystem</h2>
+      <p class="sub-lede">A small slice of what people build on Ethereum.</p>
+      <div class="grid grid-3" id="ecosystem-grid"></div>
+    </section>
+
+    <section id="learn" class="section">
+      <h2>Keep going</h2>
+      <ul class="links" id="learn-list"></ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Built for the curious. Not financial advice. ETH price via CoinGecko public API.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
